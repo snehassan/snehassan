@@ -4,8 +4,6 @@ I build AI systems that hold up in production, and I like being close to the peo
 
 Most recently I shipped a multi-model LLM ensemble for bio-imaging research at Carnegie Mellon (inference down from **45s to 12s**, evaluated on **296 benchmarks**). Before that I spent two years at **Ather Energy** building fleet telemetry and ML for an EV platform serving **50K+ daily riders**. I also founded **RecoVR**, a VR physiotherapy platform incubated at CMU.
 
-I'm looking for **Forward Deployed, AI Engineer, and Solutions Engineering** roles, remote or on-site.
-
 <p>
   <a href="https://sneha.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-sneha.is--a.dev-111827?style=flat-square" alt="Portfolio"></a>
   <a href="https://sneha.is-a.dev/blog"><img src="https://img.shields.io/badge/Blog-writing-111827?style=flat-square" alt="Blog"></a>
